@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Aesthetic Responsif</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background: #f6f6f6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #8ec5fc, #e0c3fc);
+            padding: 40px 20px;
+            text-align: center;
+            color: #fff;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 16px;
+        }
+
+        nav {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin: 0 15px;
+            color: #555;
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #8e44ad;
+        }
+
+        /* ===== GALERI RESPONSIF ===== */
+        .gallery {
+            width: 92%;
+            max-width: 1200px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            /* 200px MIN bikin HP tetap rapi */
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.4s ease, filter 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            filter: brightness(80%);
+        }
+
+        /* ===== MEDIA QUERY ===== */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 26px;
+            }
+            .gallery img {
+                height: 170px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+                font-size: 14px;
+            }
+
+            header {
+                padding: 25px 10px;
+            }
+
+            header h1 {
+                font-size: 22px;
+            }
+
+            .gallery img {
+                height: 150px;
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Galeri Aesthetic</h1>
+        <p>Tampilan rapi & lembut, otomatis menyesuaikan semua ukuran layar.</p>
+    </header>
+
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#footer">Footer</a>
+    </nav>
+
+    <section id="galeri" class="gallery">
+        <img src="BeautyPlus-photo_booth-2025-07-19T15_06_42.png" alt="Gambar 1">
+        <img src="webcam-toy-photo17.jpg" alt="Gambar 2">
+        <img src="webcam-toy-photo18.jpg" alt="Gambar 3">
+        <img src="webcam-toy-photo19.jpg" alt="Gambar 4">
+        <img src="webcam-toy-photo20.jpg" alt="Gambar 5">
+        <img src="webcam-toy-photo21.jpg" alt="Gambar 6">
+    </section>
+
+    <footer id="footer">
+        <p>© 2025 Aesthetic Gallery — Dibuat untuk projek belajar</p>
+    </footer>
+
+</body>
+</html>
